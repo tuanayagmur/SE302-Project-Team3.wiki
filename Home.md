@@ -9,7 +9,7 @@ Exam Scheduler is a Windows desktop application that creates exam schedules for 
 
 ## Download
 
-**Latest release:** _(the link to the GitHub Release page will be added here)_
+**Latest release:** [Exam Scheduler 1.0.0](https://github.com/tuanayagmur/SE302-Project-Team3/releases/tag/v1.0.0)
 
 The release has two files:
 - `ExamScheduler-Setup-1.0.0.exe`: the setup file (recommended).
@@ -116,5 +116,5 @@ The setup file is made by the GitHub Actions workflow **Windows setup file** wit
 
 ## Links
 
-- Source code: [tuanayagmur/se302-project-team3](https://github.com/tuanayagmur/se302-project-team3)
-- Releases: _(will be added after the release is published)_
+- Source code: [tuanayagmur/SE302-Project-Team3](https://github.com/tuanayagmur/SE302-Project-Team3)
+- Releases: [v1.0.0](https://github.com/tuanayagmur/SE302-Project-Team3/releases/tag/v1.0.0)
